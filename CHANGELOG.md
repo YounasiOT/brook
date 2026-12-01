@@ -21,3 +21,4 @@
 - 2026-11-27 17:01 — Adjust spacing in the layout
 - 2026-11-30 10:09 — Update project notes
 - 2026-12-01 09:50 — Note today's progress
+- 2026-12-01 10:42 — Polish button labels
