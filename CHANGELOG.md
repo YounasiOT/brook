@@ -23,3 +23,4 @@
 - 2026-12-01 09:50 — Note today's progress
 - 2026-12-01 10:42 — Polish button labels
 - 2026-12-01 12:04 — Improve loading state copy
+- 2026-12-04 09:18 — Update settings descriptions
