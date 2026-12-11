@@ -25,3 +25,4 @@
 - 2026-12-01 12:04 — Improve loading state copy
 - 2026-12-04 09:18 — Update settings descriptions
 - 2026-12-09 17:06 — Polish button labels
+- 2026-12-11 17:02 — Simplify the header wording
