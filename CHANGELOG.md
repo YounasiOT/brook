@@ -27,3 +27,4 @@
 - 2026-12-09 17:06 — Polish button labels
 - 2026-12-11 17:02 — Simplify the header wording
 - 2026-12-14 11:35 — Update project notes
+- 2026-12-14 12:44 — Adjust the mobile spacing
