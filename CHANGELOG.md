@@ -30,3 +30,4 @@
 - 2026-12-14 12:44 — Adjust the mobile spacing
 - 2026-12-14 16:10 — Polish button labels
 - 2026-12-15 11:21 — Improve loading state copy
+- 2026-12-15 13:58 — Update the status labels
